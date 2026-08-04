@@ -1,0 +1,9 @@
+{
+  "exclude_dirs": [],
+  "exclude_processes": [],
+  "hotkey_mod": "WIN+CTRL",
+  "hotkey_key": "V",
+  "max_steps_per_notch": 3,
+  "enabled_by_default": true,
+  "autostart": false
+}

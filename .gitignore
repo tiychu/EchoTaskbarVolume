@@ -1,0 +1,16 @@
+# 运行日志
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# PyInstaller 构建产物（发布版已作为 EchoTaskbarVolume.exe 提交）
+build/
+dist/
+*.spec
+
+# 操作系统
+Thumbs.db
+ehthumbs.db
+Desktop.ini
